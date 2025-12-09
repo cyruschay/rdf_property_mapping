@@ -1,3 +1,13 @@
+# Summary
+This mini-project provides a quick embeddings search of query predicate key terms against the Biolink and Relations Ontology terms (including classes, object properties, and datatype properties).
+
+**Embeddings search** (or semantic search), is a method of retrieving information based on meaning and concepts rather than exact keywords. The system first converts text (**our query, e.g. glycosylated_by**) into numerical vectors called embeddings, which are then stored in a vector database (ChromaDB, in our case). The system then finds the most similar vectors (top k) in the database to return the most conceptually relevant results.
+
+This tool covers the pipeline for the downloading and processing of the ontology files (you need not rerun Python scripts 01 - 03). Main execution is in `src/04_main.py`, where the vector database is being initialized (on first time running, using the `bge-large` embeddings model) and the embeddings search is being done.
+> [!NOTE]
+> LLM synthesis of answers are supported in this script, but such feature is temporarily disabled in our given use case.
+> To re-enable this feature, uncomment line 122 `@tool` and delete line 135-139 (the `for` loop ... `quit()`)
+
 # Usage
 > [!NOTE]
 > This section is tailored to HPC environments running on a slurm system. Make sure Ollama has been pre-installed.

@@ -1,0 +1,144 @@
+============== Slurm Job Info ==============
+ Job ID:           13374
+ Job Name:         OLLAMA
+ User:             cyruschauyeung
+ Account:          hivelab
+ Partition:        gpu
+ Node List:        gpu03
+
+ Submit Host:      login01.raptor.arc.gwu.edu
+ Submit Directory: /home/cyruschauyeung/projects/rdf_property_mapping/src
+ Work Directory:   /home/cyruschauyeung/projects/rdf_property_mapping/src
+
+ Allocated CPUs:   1
+ Allocated GPUs:   0,1
+
+ Current Time:     08:52:32
+============================================
+[GIN] 2025/12/09 - 08:52:37 | 200 |  2.415227773s |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2025/12/09 - 08:52:38 | 200 |  1.061170694s |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2025/12/09 - 08:52:39 | 200 |  1.057883538s |       127.0.0.1 | POST     "/api/embed"
+Loaded existing Chroma vector store.
+=== Query: protein glycosylated by glycan ===
+"id": "biolink:CausalMechanismQualifierEnum#glycosylation", "type": "Class", "label": "glycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glycosylation", "type": "Class", "label": "glycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#o_linked_glycosylation", "type": "Class", "label": "o_linked_glycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#n_linked_glycosylation", "type": "Class", "label": "n_linked_glycosylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#deglycosylation", "type": "Class", "label": "deglycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glycation", "type": "Class", "label": "glycation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#palmitoylation", "type": "Class", "label": "palmitoylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#palmitoylation", "type": "Class", "label": "palmitoylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glutathionylation", "type": "Class", "label": "glutathionylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glucuronidation", "type": "Class", "label": "glucuronidation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#ADP-ribosylation", "type": "Class", "label": "ADP-ribosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#acylation", "type": "Class", "label": "acylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#ribosylation", "type": "Class", "label": "ribosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#acetylation", "type": "Class", "label": "acetylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#ADP-ribosylation", "type": "Class", "label": "ADP-ribosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#farnesylation", "type": "Class", "label": "farnesylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#sumoylation", "type": "Class", "label": "sumoylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#acetylation", "type": "Class", "label": "acetylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#carbamoylation", "type": "Class", "label": "carbamoylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#sumoylation", "type": "Class", "label": "sumoylation"
+=== Query: glycan synthesized by enzyme ===
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glycosylation", "type": "Class", "label": "glycosylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#glycosylation", "type": "Class", "label": "glycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#o_linked_glycosylation", "type": "Class", "label": "o_linked_glycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#n_linked_glycosylation", "type": "Class", "label": "n_linked_glycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glycation", "type": "Class", "label": "glycation"
+
+"id": "biolink:CausalMechanismQualifierEnum#deglycosylation", "type": "Class", "label": "deglycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glucuronidation", "type": "Class", "label": "glucuronidation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#ADP-ribosylation", "type": "Class", "label": "ADP-ribosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#synthesis", "type": "Class", "label": "synthesis"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#ribosylation", "type": "Class", "label": "ribosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glutathionylation", "type": "Class", "label": "glutathionylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#myristoylation", "type": "Class", "label": "myristoylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#farnesylation", "type": "Class", "label": "farnesylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#palmitoylation", "type": "Class", "label": "palmitoylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#ADP-ribosylation", "type": "Class", "label": "ADP-ribosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#carbamoylation", "type": "Class", "label": "carbamoylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#acylation", "type": "Class", "label": "acylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#lipidation", "type": "Class", "label": "lipidation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#acetylation", "type": "Class", "label": "acetylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#sulfation", "type": "Class", "label": "sulfation"
+=== Query: glycan hydrolyzed by enzyme ===
+"id": "biolink:CausalMechanismQualifierEnum#glycosylation", "type": "Class", "label": "glycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glycosylation", "type": "Class", "label": "glycosylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#deglycosylation", "type": "Class", "label": "deglycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#n_linked_glycosylation", "type": "Class", "label": "n_linked_glycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#o_linked_glycosylation", "type": "Class", "label": "o_linked_glycosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glycation", "type": "Class", "label": "glycation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#hydrolysis", "type": "Class", "label": "hydrolysis"
+
+"id": "biolink:CausalMechanismQualifierEnum#hydrolysis", "type": "Class", "label": "hydrolysis"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glucuronidation", "type": "Class", "label": "glucuronidation"
+
+"id": "biolink:CausalMechanismQualifierEnum#de-ADP-ribosylation", "type": "Class", "label": "de-ADP-ribosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#ADP-ribosylation", "type": "Class", "label": "ADP-ribosylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#ADP-ribosylation", "type": "Class", "label": "ADP-ribosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#ribosylation", "type": "Class", "label": "ribosylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#glutathionylation", "type": "Class", "label": "glutathionylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#metabolic_processing", "type": "Class", "label": "metabolic_processing"
+
+"id": "biolink:CausalMechanismQualifierEnum#acetylation", "type": "Class", "label": "acetylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#gtpase_activation", "type": "Class", "label": "gtpase_activation"
+
+"id": "biolink:CausalMechanismQualifierEnum#palmitoylation", "type": "Class", "label": "palmitoylation"
+
+"id": "biolink:GeneOrGeneProductOrChemicalEntityAspectEnum#palmitoylation", "type": "Class", "label": "palmitoylation"
+
+"id": "biolink:CausalMechanismQualifierEnum#desumoylation", "type": "Class", "label": "desumoylation"
+============================================
+ Finish Time:      08:52:40
+ Time Taken:       8 seconds

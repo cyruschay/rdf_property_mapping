@@ -1,0 +1,72 @@
+{
+    "@context": {
+        "glygen":"https://sparql.glygen.org/content/glygen.owl",
+        "biolink": "https://biolink.github.io/biolink-model/",
+        "RO": "http://purl.obolibrary.org/obo/RO_",
+        "xsd": "http://www.w3.org/2001/XMLSchema#"
+    },
+    "entities": {
+      "Protein": {
+        "category": "http://purl.uniprot.org/core/Protein",
+        "biolink_category": "biolink:Protein",
+        "description": "A polypeptide or protein complex that can be modified by glycans."
+      },
+      "Glycan": {
+        "category": "http://purl.jp/bio/12/glyco/glycan#Saccharide",
+        "biolink_category": "biolink:ChemicalEntity",
+        "description": "A carbohydrate structure that can attach to or modify proteins."
+      },
+      "Enzyme": {
+        "category": "http://purl.uniprot.org/core/Enzyme",
+        "biolink_category": "biolink:Protein",
+        "description": "A catalytic protein such as a glycosyltransferase or glycosidase involved in glycan metabolism."
+      }
+    },
+    "predicates": [
+      {
+        "id": "MODIFIED_BY",
+        "label": "modified_by",
+        "glygen": "http://purl.jp/bio/12/glyco/conjugate#has_saccharide",
+        "domain": "Protein",
+        "range": "Glycan",
+        "description": "Indicates that a protein has a post-translational modification, where - in the case of glycosylation - the glycan is covalently attached to a protein.",
+        "mapping": {
+            "RO_ID": "",
+            "RO_label": "",
+            "biolink_predicate": "",
+            "RO_note": "",
+            "biolink_predicate_note": ""
+        }
+      },      
+      {
+        "id": "SYNTHESIZED_BY",
+        "label": "synthesized_by",
+        "glygen": "http://purl.jp/bio/12/glyco/glycan#synthesized_by",
+        "domain": "Glycan",
+        "range": "Enzyme",
+        "description": "Indicates that a glycan is synthesized by an enzyme such as a glycosyltransferase.",
+        "mapping": {
+            "RO_ID": "",
+            "RO_label": "",
+            "biolink_predicate": "",
+            "RO_note": "",
+            "biolink_predicate_note": ""
+        }
+      },
+      {
+        "id": "CLEAVED_BY",
+        "label": "cleaved_by",
+        "glygen": "http://purl.jp/bio/12/glyco/glycan#Glycosyl_Hydrolase_Reaction",
+        "domain": "Glycan",
+        "range": "Enzyme",
+        "description": "Indicates that a glycan is cleaved or degraded by an enzyme such as a glycohydrolase.",
+        "mapping": {
+          "RO_ID": "",
+          "RO_label": "",
+          "biolink_predicate": "",
+          "RO_note": "",
+          "biolink_predicate_note": ""
+        }
+      }
+    ]
+  }

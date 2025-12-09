@@ -1,15 +1,60 @@
-## Usage
+# Usage
+> [!NOTE]
+> This section is tailored to HPC environments running on a slurm system. Make sure Ollama has been pre-installed.
+
+## 1. Installing Ollama models
+
+```bash
+# On terminal window A
+module load ollama && ollama serve
+```
+
+Now, open another terminal window
+```bash
+# On terminal window B
+module load ollama
+```
+```bash
+ollama pull deepseek-r1:latest && ollama pull bge-large:latest && ollama pull qwen3:8b
+```
+On completion, you should be able to see the downloaded models:
+```bash
+ollama list
+```
+```
+> NAME                  ID              SIZE      MODIFIED    
+> bge-large:latest      b3d71c928059    670 MB    7 days ago     
+> qwen3:8b              500a1f067a9f    5.2 GB    2 weeks ago        
+> deepseek-r1:latest    6995872bfe4c    5.2 GB    3 weeks ago   
+```
+After confirming the models are there, close both windows *A* and *B* and open a new one
+
+## 2. Running the property mapper
+
+```bash
+git clone https://github.com/cyruschay/rdf_property_mapping.git && cd rdf_property_mapping
+```
+
 Install dependencies in `requirements.txt`
+```bash
+pip install -r requirements.txt
+```
+```bash
+cd src/
+```
 
-cd to `src/`
-
-Run `sbatch template.sh`
+```bash
+sbatch template.sh
+```
 
 Run `squeue` to check progress
+```bash
+squeue
+```
 
-Check output in `slurm_logs/`
+Check output in `slurm_logs/`. The output file should have the format `slurm-*_output.txt`.
 
-To change the queries for the retriever, modify line 135 in `src/04_main.py`
+To change the queries for the retriever, manually modify line 135 in `src/04_main.py` and rerun `sbatch emplate.sh`
 
 ---
 
